@@ -1,0 +1,6 @@
+# Optional neural denoising engine (DeepFilterNet3)
+# Without these packages, Audio Studio Master automatically falls back to its built-in Wiener engine.
+-r requirements.txt
+torch>=2.0.0
+torchaudio>=2.0.0
+deepfilternet>=0.5.6

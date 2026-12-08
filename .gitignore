@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Runtime logs & backups
+enhance.log
+*.bak
+
+# Generated audio / diagnostic artifacts & local media samples
+*_diagnose.html
+*_issues.json
+*_audacity_labels.txt
+*_reaper_markers.csv
+*_clips/
+*_enhanced_master.*
+*_repaired.*
+tests/fixtures/*.flac
+tests/fixtures/*.wav
+tests/fixtures/*.mp3
+tests/fixtures/*.mp4
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
